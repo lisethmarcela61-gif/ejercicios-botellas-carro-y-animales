@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Ejemplos script></h1>
+
+    <script>
+        let nombre_usuario = "lis";
+        console.log(nombre_usuario);
+        let apellido_usuario = prompt("apellido del usuario");
+        console.log(nombre_usuario + " " + apellido_usuario);
+    </Script>
+<style>
+    #texto-titulo{
+        color:blueviolet;
+        text-shadow: 4px 4px 4px pink;
+    }
+    #nuevo{
+        color: blueviolet;
+        font-size: ;
+    }
+</style>
+
+<h1 id="texto-titulo">Mi Titulo Principal</h1>
+<h2 class="titulo-texto">Mi Titulo Principal</h2>
+<h2 id="texto-subtitulo">Mi Subtitulo</h2>
+<h2></h2>
+
+<script>
+    let textoTitulo = document.getElementById("texto-titulo");
+    console.log(textoTitulo);
+    textoTitulo.innerHTML = "<p> Hola usuario.... </p>";
+    console.log(textoTitulo);
+
+    let titulosTextos = document.querySelectorAll(".titulo-texto"); //tomo el dom
+    titulosTextos.setAttribute("id","nuevo")
+    /*
+    for (let i = 0; i < titulosTextos.length; i++) {
+        console.log(titulosTextos[i]);
+}*
+</script>
+
+
+</body>
+</html>
